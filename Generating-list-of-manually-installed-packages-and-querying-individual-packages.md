@@ -1,3 +1,3 @@
-https://askubuntu.com/a/138486
+**Command** `apt-mark showmanual`
 
-`apt-mark showmanual`
+https://askubuntu.com/a/138486
