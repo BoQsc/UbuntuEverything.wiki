@@ -1,4 +1,4 @@
 Welcome to the UbuntuEverything wiki!
 
 
-[test](./test)
+[test](file:///Users/Me/Folder/file.jpg)
